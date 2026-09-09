@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shresth Chaudhary — Portfolio</title>
+<meta name="description" content="Shresth Chaudhary — CS undergraduate at UPES Dehradun, competitive programmer and hackathon builder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="pixelGrid" class="bg-canvas"></canvas>
+
+<!-- ============ MOBILE TOP BAR ============ -->
+<div class="mobile-bar">
+  <span class="mobile-name">Shresth Chaudhary</span>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <svg id="iconMenu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    <svg id="iconClose" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+</div>
+
+<!-- ============ LEFT PANEL ============ -->
+<aside class="rail" id="mobileMenu">
+  <div class="rail-top">
+    <p class="rail-name">Shresth<br>Chaudhary</p>
+    <p class="rail-role">B.Tech CSE, UPES Dehradun · Batch 5</p>
+  </div>
+
+  <nav class="rail-nav" aria-label="Section navigation">
+    <a href="#intro" class="rail-link" data-section="intro">Intro</a>
+    <a href="#about" class="rail-link" data-section="about">About</a>
+    <a href="#projects" class="rail-link" data-section="projects">Projects</a>
+    <a href="#contact" class="rail-link" data-section="contact">Contact</a>
+  </nav>
+
+  <div class="rail-verdicts">
+    <span class="verdict verdict-ac"> Problem Solving</span>
+    <span class="verdict verdict-ac"> DSA</span>
+    <span class="verdict verdict-ac"> Hackathons</span>
+   
+  </div>
+
+  <div class="rail-bottom">
+    <a href="mailto:shresthchaudhary12345@gmail.com" class="rail-contact" id="railEmailLink">shresthchaudhary12345@gmail.com</a>
+    <a href="https://github.com/Shresth-chaudhary1337" class="rail-contact" target="_blank" rel="noopener" id="railGithubLink">github.com/Shresth-chaudhary1337</a>
+  </div>
+</aside>
+
+<!-- ============ MAIN ============ -->
+<main class="main">
+
+  <!-- INTRO -->
+  <section class="panel intro" id="intro">
+    <div class="intro-photo">
+      <img src="assets/shresth.jpg" alt="Shresth Chaudhary"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <span class="intro-photo-fallback">SC</span>
+    </div>
+    <p class="intro-lead">Most of what I build starts as a problem someone hands me under a countdown.</p>
+    <p class="intro-sub">As a second-year Computer Science student, I am focused on strengthening my problem-solving skills, exploring software development, and turning ideas into functional and meaningful solutions.</p>
+    <div class="intro-actions">
+      <a href="#projects" class="btn btn-solid">See what I've built</a>
+      <a href="mailto:shresthchaudhary12345@gmail.com" class="btn btn-outline">Email me</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="panel about" id="about">
+    <div class="about-photo-wrap">
+      <div class="about-photo">
+        <img src="assets/shresth.jpg" alt="Shresth Chaudhary"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-fallback">
+          <span>SC</span>
+          <small>assets/shresth.jpg</small>
+        </div>
+      </div>
+      <p class="photo-caption">Shresth Chaudhary · CSE · UPES Dehradun</p>
+    </div>
+    <h2 class="panel-title">About</h2>
+    <p class="about-bio">
+     I’m a second-year Computer Science student at UPES, Dehradun, passionate about problem-solving, Data Structures and Algorithms, and software development. Through competitive programming, hackathons, and personal projects, I continuously work to strengthen my technical and logical skills.
+    </p>
+
+    <h3 class="about-subhead">Strengths</h3>
+    <div class="tag-row">
+      <span class="tag">Problem Solving</span>
+      <span class="tag">Data Structures &amp; Algorithms</span>
+      <span class="tag">Logical Reasoning</span>
+    </div>
+
+    <h3 class="about-subhead">Languages &amp; tools</h3>
+    <div class="tag-row">
+      <span class="tag tag-mono">C / C++</span>
+      <span class="tag tag-mono">Python</span>
+      <span class="tag tag-mono">HTML</span>
+      <span class="tag tag-mono">CSS</span>
+      <span class="tag tag-mono">JavaScript</span>
+    </div>
+
+    <h3 class="about-subhead">Competitions</h3>
+    <div class="tag-row">
+      <span class="tag tag-outline">Smart India Hackathon</span>
+      <span class="tag tag-outline">Competitive Coding</span>
+      <span class="tag tag-outline">Campus Hackathons</span>
+    </div>
+
+    <h3 class="about-subhead">Coursework</h3>
+    <div class="tag-row">
+      <span class="tag tag-outline">Data Structures &amp; Algorithms</span>
+      <span class="tag tag-outline">Object-Oriented Programming</span>
+      <span class="tag tag-outline">Operating Systems</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="panel projects" id="projects">
+    <h2 class="panel-title">Projects</h2>
+    <p class="panel-lead">A few projects I’ve worked on along the way.</p>
+
+    <div class="log">
+
+      <article class="log-row">
+        <div class="log-main">
+          <h3 class="log-title">Cat–Dog–Other Image Classifier</h3>
+          <p class="log-desc">
+            <strong>Started as a simple question — can a model tell a cat from a dog from a photo of neither —
+            and turned into a full classification pipeline. Every image gets grayscaled, resized down
+            to 64×64, and flattened into a 4096-value vector before a Support Vector Machine decides
+            what it's looking at, wrapped in a Tkinter interface so predictions run the moment a new
+            image is uploaded. Built and trained with a project partner.</strong>
+          </p>
+          <div class="tag-row">
+            <span class="tag tag-mono">Python</span>
+            <span class="tag tag-mono">scikit-learn</span>
+            <span class="tag tag-mono">NumPy</span>
+            <span class="tag tag-mono">Pillow</span>
+          </div>
+        </div>
+        <a href="https://github.com/Shresth-chaudhary1337/Dog-cat-Classifier.git" class="log-link" target="_blank" rel="noopener" id="ghLink1">Source</a>
+      </article>
+
+      <article class="log-row">
+        <div class="log-main">
+          <h3 class="log-title">Global Alliances &amp; Sanctions Visualizer</h3>
+          <p class="log-desc">
+            <strong>Countries don't exist in isolation — this tool maps how they're tied together through
+            alliances and sanctions. Pick a country and it pulls every relationship it's part of into a
+            table, a force-directed graph, and a world map, with sanctions in red and alliances in blue
+            so the geopolitics stay readable at a glance. Runs on Pandas for the data wrangling,
+            NetworkX for the graph layout, and Plotly for the map, all inside a Tkinter shell.</strong>
+          </p>
+          <div class="tag-row">
+            <span class="tag tag-mono">Python</span>
+            <span class="tag tag-mono">Pandas</span>
+            <span class="tag tag-mono">NetworkX</span>
+            <span class="tag tag-mono">Plotly</span>
+          </div>
+        </div>
+        <a href="https://github.com/Shresth-chaudhary1337/Global-Sanction-Analyzer.git" class="log-link" target="_blank" rel="noopener" id="ghLink3">Source</a>
+      </article>
+
+      <article class="log-row">
+        <div class="log-main">
+          <h3 class="log-title">100 Days of Code</h3>
+          <p class="log-desc">
+            <strong>A 100-day DSA journey focused on building consistency through daily problem-solving. I practiced data structures and algorithms regularly, strengthened my logical thinking, and worked on improving my approach to solving coding problems.</strong>
+          </p>
+          <div class="tag-row">
+            <span class="tag tag-mono">C++</span>
+            <span class="tag tag-mono">Data Structures</span>
+            <span class="tag tag-mono">Algorithms</span>
+          </div>
+        </div>
+        <a href="https://github.com/Shresth-chaudhary1337/100daysDSA.git" class="log-link" target="_blank" rel="noopener" id="ghLink2">Source</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="panel contact" id="contact">
+    <h2 class="panel-title">Get in touch</h2>
+    <p class="panel-lead">Open to internships, collaborations, or just talking through an interesting problem.</p>
+    <div class="contact-links">
+      <a href="mailto:shresthchaudhary12345@gmail.com" class="contact-link" id="contactEmailLink">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">shresthchaudhary12345@gmail.com</span>
+      </a>
+      <a href="https://github.com/Shresth-chaudhary1337" class="contact-link" target="_blank" rel="noopener" id="contactGithubLink">
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">github.com/Shresth-chaudhary1337</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="footer-copy">©️ <span id="year"></span> Shresth Chaudhary. Built with HTML, CSS &amp; JavaScript.</p>
+    <a href="documentation.md" download class="footer-download">Download documentation</a>
+  </footer>
+
+</main>
+
+<script src="pixel-grid.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
